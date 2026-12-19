@@ -33,7 +33,6 @@ On Linux, pyttsx3 also needs eSpeak: `sudo apt install espeak-ng`.
 
 ## Results and reflection
 
-
 Evaluated as a human listener (informal MOS-style rating). Voice: Microsoft David Desktop (SAPI5), 175 wpm, volume 1.0.
 
 | Criterion | Rating |
@@ -51,4 +50,20 @@ A short lab-closing announcement (see "Text synthesized" above). I picked it bec
 **2. What TTS tool or library did you use?**
 pyttsx3, an offline Python library that uses the operating system's built-in voices (Microsoft SAPI5 on Windows). Output saved to `output_audio.wav`.
 
-**3. Was the
+**3. Was the generated speech understandable?**
+Yes. I could understand every word, including the numbers, date and time.
+
+**4. Did the output sound natural, robotic, or somewhere in between?**
+Robotic. The voice was clear but had a flat tone with little change in pitch or emphasis. It scored very well on understandability but not on naturalness.
+
+**5. Were any words mispronounced or awkwardly spoken?**
+"GitHub" and "NLP" sounded awkward. Brand names and acronyms are often missing from a basic engine's pronunciation dictionary, so it has to guess.
+
+**6. How did the pacing and pauses affect the quality of the speech?**
+They helped a lot. Natural pauses at punctuation split the announcement into clear chunks, and 175 wpm was fast enough to sound normal but slow enough to catch details like the room number and time.
+
+**7. What is one strength of the system?**
+It's simple and reliable: fully offline, no API key, near-instant output, and only a few lines of Python to control voice, speed and volume.
+
+**8. What is one limitation of the system?**
+Robotic prosody: a flat tone with no emphasis, plus trouble with specialized terms. Modern neural TTS sounds far more human. Also, pyttsx3 2.99 on Windows froze after saving the audio file, even though the file was saved correctly.
