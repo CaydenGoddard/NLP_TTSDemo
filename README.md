@@ -30,12 +30,25 @@ python TTS.py
 
 On Linux, pyttsx3 also needs eSpeak: `sudo apt install espeak-ng`.
 
-## Console output
-
-<!-- Add your screenshots here, e.g.: -->
-<!-- ![Synthesis output](screenshots/synthesis.png) -->
-<!-- ![Ratings summary](screenshots/summary.png) -->
 
 ## Results and reflection
 
-<!-- Paste your reflection answers here -->
+
+Evaluated as a human listener (informal MOS-style rating). Voice: Microsoft David Desktop (SAPI5), 175 wpm, volume 1.0.
+
+| Criterion | Rating |
+|---|---|
+| Intelligibility | 5/5 (every word was clear) |
+| Naturalness | Robotic (flat, even tone) |
+| Pronunciation | Mostly correct; "GitHub" and "NLP" sounded awkward |
+| Pauses | Natural at commas, the colon and periods |
+| Speaking rate | 175 wpm felt about right |
+| Estimated overall MOS | ~3/5 |
+
+**1. What text did you choose to synthesize?**
+A short lab-closing announcement (see "Text synthesized" above). I picked it because it contains a room number, an ordinal date, a time, abbreviations (NLP, Dr., p.m.), a brand name (GitHub), a question, and punctuation that should create pauses.
+
+**2. What TTS tool or library did you use?**
+pyttsx3, an offline Python library that uses the operating system's built-in voices (Microsoft SAPI5 on Windows). Output saved to `output_audio.wav`.
+
+**3. Was the
